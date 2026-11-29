@@ -1,48 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2419,100:2C3B2C&height=160&section=header&text=Kurinji%20Eswar%20J%20A&fontColor=D4C199&fontSize=42&fontAlignY=40&desc=Applied%20AI%20%C2%B7%20Research%20%C2%B7%20Engineering&descColor=9BAA96&descSize=16&descAlignY=62" width="100%" alt="Kurinji Eswar J A — Applied AI, Research, Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:1D4ED8&height=180&section=header&text=Kurinji%20Eswar%20J%20A&fontColor=F8FAFC&fontSize=44&fontAlignY=38&desc=Applied%20AI%20%C2%B7%20Research%20%C2%B7%20Engineering&descColor=BFDBFE&descSize=16&descAlignY=60" width="100%" alt="Kurinji Eswar J A — Applied AI, Research, Engineering"/>
 
-**B.Tech. Computer Science & Engineering · SRM Institute of Science & Technology · 2024 – 2028 · CGPA 8.5**
-Founder, Kuralara WebFlux · Technical & Research Lead, AAAI Student Chapter, SRMIST
-Tiruchirappalli, Tamil Nadu, India
+Computer Science undergraduate building research-grade AI systems.
+Founder of Kuralara WebFlux · Technical & Research Lead, AAAI Student Chapter, SRMIST
 
-<a href="https://linkedin.com/in/kurinji-eswar"><img src="https://img.shields.io/badge/LinkedIn-1A2419?style=for-the-badge&logo=linkedin&logoColor=D4C199" alt="LinkedIn"/></a>
-<a href="https://kuralarawebflux.com"><img src="https://img.shields.io/badge/Kuralara_WebFlux-1A2419?style=for-the-badge&logo=googlechrome&logoColor=D4C199" alt="Kuralara WebFlux"/></a>
-<a href="https://x.com/Kurinji_Offl"><img src="https://img.shields.io/badge/X-1A2419?style=for-the-badge&logo=x&logoColor=D4C199" alt="X"/></a>
-<a href="mailto:kurinjieswarofficial@gmail.com"><img src="https://img.shields.io/badge/Email-1A2419?style=for-the-badge&logo=gmail&logoColor=D4C199" alt="Email"/></a>
+<a href="https://linkedin.com/in/kurinji-eswar"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/></a>
+<a href="https://kuralarawebflux.com"><img src="https://img.shields.io/badge/Kuralara_WebFlux-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Kuralara WebFlux"/></a>
+<a href="https://x.com/Kurinji_Offl"><img src="https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=60A5FA" alt="X"/></a>
+<a href="mailto:kurinjieswarofficial@gmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email"/></a>
 
-*யாதும் ஊரே யாவரும் கேளிர் — Every place is our home; everyone is our kin.*
-<sub>Kaniyan Poongundranar · Purananuru</sub>
+[Snapshot](#snapshot) · [Patents](#patents) · [Work](#selected-work) · [Experience](#experience) · [Stack](#technology) · [Contact](#contact)
 
 </div>
 
----
+&nbsp;
 
-## About
+## Snapshot
 
-I am a Computer Science undergraduate working in **applied AI, deep learning, computer vision, and intelligent systems**. My work sits between research and engineering: I combine experimentation, statistical analysis, machine learning, software development, and embedded systems to solve real-world problems.
+| | |
+|:--|:--|
+| **Education** | B.Tech. Computer Science & Engineering, SRM Institute of Science & Technology (2024 – 2028) · CGPA 8.5 / 10 |
+| **Focus** | Deep Learning · Computer Vision · Medical AI · Edge AI · Time-Series Analysis |
+| **Approach** | Understand → Investigate → Experiment → Evaluate → Engineer |
+| **Location** | Tiruchirappalli, Tamil Nadu, India |
 
-My railway-inspection research has reached a **published patent**, and I currently lead technical and research initiatives for the AAAI Student Chapter at SRMIST.
+My work sits between research and engineering. I combine experimentation, statistical analysis, machine learning, software development, and embedded systems to solve real-world problems. My railway-inspection research has reached a **published patent**.
 
-**Research interests:** Deep Learning · Computer Vision · Medical AI · Edge AI · Time-Series Analysis
-
----
+&nbsp;
 
 ## Patents
 
 | Invention | Domain | Status |
-|:--|:--|:--|
-| **Vision-Guided Laser QR Encoding for Railway Track Components** | Computer Vision · Embedded AI | ![Published](https://img.shields.io/badge/PUBLISHED-D4C199?style=flat-square&labelColor=1A2419) |
-| **NovaShield AI** — Autonomous Cybersecurity Framework | AI Threat Detection · Zero Trust | ![Filed](https://img.shields.io/badge/FILED-8C9C87?style=flat-square&labelColor=1A2419) |
+|:--|:--|:--:|
+| **Vision-Guided Laser QR Encoding for Railway Track Components** | Computer Vision · Embedded AI | ![Published](https://img.shields.io/badge/PUBLISHED-2563EB?style=flat-square) |
+| **NovaShield AI**, an autonomous cybersecurity framework | AI Threat Detection · Zero Trust | ![Filed](https://img.shields.io/badge/FILED-64748B?style=flat-square) |
 
----
+&nbsp;
 
 ## Selected Work
 
 ### Vision-Guided Laser QR Encoding for Railway Track Components
-*Patent published · Computer Vision · Embedded AI*
+`Patent Published` `Computer Vision` `Semantic Segmentation` `Embedded AI`
 
-A railway inspection prototype that combines semantic segmentation, clean-zone localization, coordinate projection, and embedded laser control.
+A railway inspection prototype combining semantic segmentation, clean-zone localization, coordinate projection, and embedded laser control.
 
 ```
 Camera → SegFormer-B0 → Rust / Clear-Metal Segmentation
@@ -50,65 +51,62 @@ Camera → SegFormer-B0 → Rust / Clear-Metal Segmentation
        → ESP32 Pan–Tilt Control → Laser Target
 ```
 
-| Metric | Result |
-|:--|--:|
-| Clear-Metal IoU | 0.78 |
-| Rust IoU | 0.74 |
-| Laser targeting error @ 35 cm | ≈ 2.1 mm |
-| Custom dataset | 112 images |
+| Clear-Metal IoU | Rust IoU | Targeting error @ 35 cm | Custom dataset |
+|:--:|:--:|:--:|:--:|
+| **0.78** | **0.74** | **≈ 2.1 mm** | **112 images** |
 
 ### Power Grid Inertia Prediction & Estimation
-*Research Intern, NIT Puducherry · December 2025*
+`Research Intern, NIT Puducherry · Dec 2025` `Time-Series` `Signal Processing` `Deep Learning`
 
 Individual research on grid inertia estimation from frequency time-series data.
 
-- **Signal processing:** ROCOF extraction, Savitzky–Golay filtering
-- **Deep learning:** LSTM, GRU, BiLSTM for multi-step prediction
-- **Direction:** physics-guided estimation via the Swing Equation alongside data-driven models
+- **Signal processing:** ROCOF extraction and Savitzky–Golay filtering
+- **Deep learning:** LSTM, GRU, and BiLSTM for multi-step prediction
+- **Direction:** physics-guided estimation via the Swing Equation, alongside data-driven models
 
 ### AI-Enabled Wearable System for Chronic Disease Monitoring
-*Independent research · Manuscript complete*
+`Independent Research · Manuscript Complete` `Medical AI` `Edge AI` `Federated Learning` `Explainable AI`
 
-A framework for continuous physiological monitoring and health-risk assessment, covering trend prediction, early-warning systems, multimodal sensing, edge–cloud collaboration, personalized and federated learning, and explainable, privacy-preserving AI.
+A framework for continuous physiological monitoring and health-risk assessment, covering trend prediction, early-warning systems, multimodal sensing, edge–cloud collaboration, personalized and federated learning, and privacy-preserving, explainable AI.
 
 ### Tuberculosis Detection Using Deep CNNs
-*Medical AI · MobileNetV2 · Flask*
+`Medical AI` `MobileNetV2` `Flask` `Explainable AI`
 
-Automated pulmonary TB detection from chest X-rays, with interpretability for cavity detection, pleural-effusion assessment, and anatomical-zone analysis.
+Automated pulmonary TB detection from chest X-rays, with interpretability covering cavity detection, pleural-effusion assessment, and anatomical-zone analysis.
 
 | Accuracy | Sensitivity | AUC |
 |:--:|:--:|:--:|
-| 94.2% | 92.8% | 0.967 |
+| **94.2%** | **92.8%** | **0.967** |
 
 ### NovaShield AI
-*Patent filed · Cybersecurity*
+`Patent Filed` `AI Threat Detection` `Zero Trust` `Cloud Security`
 
-An autonomous framework for anomalous system and log-activity detection, covering AI threat detection, automated response, Zero Trust, and cloud security.
+An autonomous framework for anomalous system and log-activity detection, with automated response.
 
 ### WelfareSync
-*Multi-tenant resident welfare analytics and monitoring system · [Repository](https://github.com/Kurinji-Eswar/WelfareSync)*
+`Node.js` `PostgreSQL` `MongoDB` `Redis`
 
-Node.js · PostgreSQL · MongoDB · Redis — multi-tenant architecture, REST APIs, event-driven design.
+Multi-tenant resident welfare analytics and monitoring system, built on REST APIs and an event-driven architecture. [View repository →](https://github.com/Kurinji-Eswar/WelfareSync)
 
----
+&nbsp;
 
-## Founder — [Kuralara WebFlux](https://kuralarawebflux.com)
+## Founder
 
-Founded in 2025. Builds digital products and web solutions.
+**[Kuralara WebFlux](https://kuralarawebflux.com)** (2025 – Present): digital products and web solutions.
 
----
+&nbsp;
 
 ## Experience
 
 | Role | Organization | Period |
 |:--|:--|:--|
-| **Research Intern** — grid inertia prediction with signal processing and deep learning | NIT Puducherry | Dec 2025 |
-| **Full Stack Web Development Intern** — MERN stack, REST APIs, debugging and performance | Axcentra | Dec 2025 – Jan 2026 |
-| **Data Science Intern** — Python, Pandas, Scikit-learn, feature engineering, ML prototypes | Prodigy InfoTech | Jun – Jul 2025 |
-| **Python Full Stack Intern** — Python applications, databases, software development | EduSkills Foundation | Jan – Mar 2025 |
-| **Web Development Intern** — responsive, modular HTML/CSS/JavaScript interfaces | Prodigy InfoTech | Jan – Feb 2025 |
+| **Research Intern**: grid inertia prediction, signal processing, deep learning | NIT Puducherry | Dec 2025 |
+| **Full Stack Web Development Intern**: MERN stack, REST APIs, performance | Axcentra | Dec 2025 – Jan 2026 |
+| **Data Science Intern**: Python, Pandas, Scikit-learn, ML prototypes | Prodigy InfoTech | Jun – Jul 2025 |
+| **Python Full Stack Intern**: Python applications and databases | EduSkills Foundation | Jan – Mar 2025 |
+| **Web Development Intern**: responsive, modular front-end interfaces | Prodigy InfoTech | Jan – Feb 2025 |
 
-## Leadership
+### Leadership
 
 | Position | Organization | Period |
 |:--|:--|:--|
@@ -118,7 +116,7 @@ Founded in 2025. Builds digital products and web solutions.
 | **Global Contributor** | Open Source Connect | 2025 – Present |
 | **Accounts Coordinator** | Entrepreneurship Development Cell, SRMIST | 2024 – 2025 |
 
----
+&nbsp;
 
 ## Technology
 
@@ -129,32 +127,35 @@ Founded in 2025. Builds digital products and web solutions.
 | **Data & Infrastructure** | PostgreSQL, MongoDB, MySQL, SQLite, Redis · Docker, AWS · ESP32 |
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,java,js,nodejs,postgres,mongodb,redis,docker,aws,git,github&perline=8&theme=dark" alt="Technology stack"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,java,js,nodejs,postgres,mongodb,redis,docker,aws,git,github&perline=8" alt="Technology stack"/>
 </div>
 
----
+&nbsp;
 
-## Certifications & Activities
+## Certifications
 
-- **Python Programming: Beginner to Advanced** — GUVI / HCL (Google for Education Partner)
-- **Python Developer Certification** — freeCodeCamp
-- **Agentic AI Workshop** — KAMALA AI Program
-- **Foundations of Positive Psychology** — five-course specialization
-- **Varnam '26** — AI No-Code Connect · Slide Pitch / Paper Presentation · Supercharging CRM with AI
+- **Python Programming: Beginner to Advanced**, GUVI / HCL (Google for Education Partner)
+- **Python Developer Certification**, freeCodeCamp
+- **Foundations of Positive Psychology**, five-course specialization
+
+&nbsp;
 
 ## Beyond Computing
 
-Trained in **Bharatanatyam, Yoga, and Kung Fu**, with multiple medals across all three. Recognitions include the **Kalai Ilamani Award** (Government of Tamil Nadu) and **Third Place at State-Level Kala Utsav** (Bharatanatyam). These disciplines shape how I work: with precision, patience, and consistency.
+Trained in **Bharatanatyam, Yoga, and Kung Fu**, with multiple medals across all three. Recognitions include the **Kalai Ilamani Award** (Government of Tamil Nadu) and **Third Place at State-Level Kala Utsav** (Bharatanatyam). These disciplines shape how I work: precision, patience, and consistency.
 
----
+&nbsp;
+
+## Contact
 
 <div align="center">
 
 **Research with purpose. Engineering with discipline.**
-அறிவு · ஆய்வு · ஆக்கம் — *Knowledge · Research · Creation*
 
 <a href="https://github.com/Kurinji-Eswar">GitHub</a> · <a href="https://linkedin.com/in/kurinji-eswar">LinkedIn</a> · <a href="https://kuralarawebflux.com">Kuralara WebFlux</a> · <a href="https://x.com/Kurinji_Offl">X</a> · <a href="mailto:kurinjieswarofficial@gmail.com">Email</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C3B2C,100:1A2419&height=90&section=footer" width="100%" alt=""/>
+*யாதும் ஊரே யாவரும் கேளிர்* — Every place is our home; everyone is our kin.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0B1220&height=90&section=footer" width="100%" alt=""/>
 
 </div>
