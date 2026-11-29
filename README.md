@@ -18,7 +18,7 @@
 
 </div>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Snapshot
 
@@ -59,7 +59,7 @@ Open-source contribution
 </tr>
 </table>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## What I Do
 
@@ -94,7 +94,7 @@ Preprocessing, feature engineering, and ML prototyping with the Python data stac
 <td width="50%" valign="top">
 
 ### Cloud & Embedded
-Cloud deployment and containers, plus embedded control on ESP32 for edge systems.
+AWS and Docker fundamentals, plus embedded control on ESP32 for edge systems.
 
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark" alt=""/>
 
@@ -102,7 +102,7 @@ Cloud deployment and containers, plus embedded control on ESP32 for edge systems
 </tr>
 </table>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Research & Patents
 
@@ -125,7 +125,7 @@ flowchart LR
 |:--:|:--:|:--:|:--:|
 | **0.78** | **0.74** | **≈ 2.1 mm** | **112 images** |
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 <table>
 <tr>
@@ -152,7 +152,7 @@ Continuous physiological monitoring and health-risk assessment: early-warning sy
 #### NovaShield AI
 ![Patent Filed](https://img.shields.io/badge/PATENT-FILED-64748B?style=flat-square&labelColor=0A0F1E)
 
-Autonomous cybersecurity framework for anomalous system and log-activity detection with automated response, built around Zero Trust principles.
+Autonomous cybersecurity framework for anomalous system and log-activity detection with automated response, with a Zero Trust and cloud-security focus.
 
 </td>
 <td width="50%" valign="top">
@@ -166,7 +166,7 @@ Pulmonary TB detection from chest X-rays in a Flask application, with cavity det
 </tr>
 </table>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Featured Projects
 
@@ -185,7 +185,7 @@ Multi-tenant resident welfare analytics and monitoring system with REST APIs and
 <td width="50%" valign="top">
 
 ### Kuralara WebFlux
-Founded in 2025. Digital products and web solutions for clients.
+Founded in 2025. Building digital products and web solutions.
 
 ![Founder](https://img.shields.io/badge/FOUNDER-8B5CF6?style=flat-square&labelColor=0A0F1E)
 
@@ -195,24 +195,31 @@ Founded in 2025. Digital products and web solutions for clients.
 </tr>
 </table>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Experience & Leadership
 
+### Internships
+
 | Period | Role | Organization |
 |:--|:--|:--|
-| 2026 – Present | **Technical & Research Lead** | AAAI Student Chapter, SRMIST |
-| 2026 – Present | **Student Coordinator** | Student Editorial Board, CSE |
 | Dec 2025 – Jan 2026 | **Full Stack Web Development Intern** | Axcentra |
 | Dec 2025 | **Research Intern** | NIT Puducherry |
-| 2025 – Present | **Founder** | Kuralara WebFlux |
-| 2025 – Present | **Global Contributor** | Open Source Connect |
 | Jun – Jul 2025 | **Data Science Intern** | Prodigy InfoTech |
 | Jan – Mar 2025 | **Python Full Stack Intern** | EduSkills Foundation |
 | Jan – Feb 2025 | **Web Development Intern** | Prodigy InfoTech |
+
+### Leadership
+
+| Period | Position | Organization |
+|:--|:--|:--|
+| 2026 – Present | **Technical & Research Lead** | AAAI Student Chapter, SRMIST |
+| 2026 – Present | **Student Coordinator** | Student Editorial Board, CSE |
+| 2025 – Present | **Founder** | Kuralara WebFlux |
+| 2025 – Present | **Global Contributor** | Open Source Connect |
 | 2024 – 2025 | **Accounts Coordinator** | Entrepreneurship Development Cell, SRMIST |
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Technology
 
@@ -224,7 +231,7 @@ Founded in 2025. Digital products and web solutions for clients.
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark" alt=""/> |
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,git,github&theme=dark" alt=""/> |
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Open Source
 
@@ -232,7 +239,7 @@ Founded in 2025. Digital products and web solutions for clients.
 
 Global Contributor at Open Source Connect. Merged pull requests and maintained repositories will be listed here as they land.
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## GitHub Analytics
 
@@ -245,7 +252,7 @@ Global Contributor at Open Source Connect. Merged pull requests and maintained r
 
 </div>
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Music Space
 
@@ -255,19 +262,19 @@ Global Contributor at Open Source Connect. Merged pull requests and maintained r
 *Top tracks will appear here after the first workflow run.*
 <!-- SPOTIFY:END -->
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Beyond Code
 
 Trained in **Bharatanatyam, Yoga, and Kung Fu**, with multiple medals across all three. Recognitions include the **Kalai Ilamani Award** (Government of Tamil Nadu) and **Third Place at State-Level Kala Utsav** (Bharatanatyam).
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Certifications
 
 Python Programming: Beginner to Advanced (GUVI / HCL) · Python Developer Certification (freeCodeCamp) · Foundations of Positive Psychology (five-course specialization)
 
-&nbsp;
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
 
 ## Contact
 
