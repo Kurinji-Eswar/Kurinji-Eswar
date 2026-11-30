@@ -259,7 +259,13 @@ Global Contributor at Open Source Connect. Merged pull requests and maintained r
 **My all-time favourites**, updated daily from Spotify.
 
 <!-- SPOTIFY:START -->
-*Top tracks will appear here after the first workflow run.*
+| | |
+|:--|:--|
+| <a href="https://open.spotify.com/track/3yFcxJxNkq5LVQnvs0yiXM"><img src="https://i.scdn.co/image/ab67616d00001e02d5ef2170c8c73196d380863d" width="56" alt="Naan (Original Motion Picture Soundtrack)"/></a> | **[Makkayala](https://open.spotify.com/track/3yFcxJxNkq5LVQnvs0yiXM)**<br><sub>Krishan Maheson, Mark Thomas, Shakthisree Gopalan</sub> |
+| <a href="https://open.spotify.com/track/6z5rgilnfViBiGBqHAPxN9"><img src="https://i.scdn.co/image/ab67616d00001e02bc534982af986e67712af24e" width="56" alt="Annakiliye"/></a> | **[Annakiliye](https://open.spotify.com/track/6z5rgilnfViBiGBqHAPxN9)**<br><sub>Smith Asher, Dheekshitha</sub> |
+| <a href="https://open.spotify.com/track/0VUpJnr5VJtuPNx00YXP1g"><img src="https://i.scdn.co/image/ab67616d00001e02f48875bb4190924861aa04ac" width="56" alt="VadaChennai (Original Motion Picture Soundtrack)"/></a> | **[Kaarkuzhal Kadavaiye](https://open.spotify.com/track/0VUpJnr5VJtuPNx00YXP1g)**<br><sub>Sriram Parthasarathy, Vijaynarain, Ananthu, Santhosh Narayanan, Pradeep Kumar, Vivek</sub> |
+| <a href="https://open.spotify.com/track/5TL3UHuEBRMPbAIAOiPJmc"><img src="https://i.scdn.co/image/ab67616d00001e021d95a687101bd4cd802c83a1" width="56" alt="Yaaradi Nee Mohini (Original Motion Picture Soundtrack)"/></a> | **[Engeyo Paartha](https://open.spotify.com/track/5TL3UHuEBRMPbAIAOiPJmc)**<br><sub>Yuvan Shankar Raja, Udit Narayan, Na.Muthukumar</sub> |
+| <a href="https://open.spotify.com/track/2dZWbN4XWSPLJtPVhgSLCE"><img src="https://i.scdn.co/image/ab67616d00001e02e96c748389451adf9fec486e" width="56" alt="Rathinamo"/></a> | **[Rathinamo](https://open.spotify.com/track/2dZWbN4XWSPLJtPVhgSLCE)**<br><sub>Saurav Srisan</sub> |
 <!-- SPOTIFY:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:6D28D9&height=1&width=100%25" width="100%" height="1" alt=""/>
